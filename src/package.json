@@ -1,0 +1,23 @@
+{
+  "name": "holubi-posta",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test ../test/*.mjs"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.2",
+    "peerjs": "^1.5.5"
+  },
+  "devDependencies": {
+    "@fontsource-variable/sofia-sans": "^5.3.1",
+    "@fontsource-variable/sofia-sans-extra-condensed": "^5.3.1",
+    "@fontsource/patrick-hand": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "topojson-client": "^3.1.0",
+    "topojson-server": "^3.0.1",
+    "topojson-simplify": "^3.0.3",
+    "world-atlas": "^2.0.2"
+  }
+}
